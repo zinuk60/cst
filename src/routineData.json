@@ -1,0 +1,51 @@
+
+[
+  {
+    "id": 1,
+    "semester": "1st semester",
+    "image": "./Image/routine.png",
+    "shift": "Morning"
+  },
+  {
+    "id": 2,
+    "semester": "1st semester",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f",
+    "shift": "Day"
+  },
+  {
+    "id": 3,
+    "semester": "3rd semester",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7",
+    "shift": "Morning"
+  },
+  {
+    "id": 4,
+    "semester": "3rd semester",
+    "image": "https://images.unsplash.com/photo-1562774053-701939883568",
+    "shift": "Day"
+  },
+  {
+    "id": 5,
+    "semester": "5th semester",
+    "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f",
+    "shift": "Morning"
+  },
+  {
+    "id": 6,
+    "semester": "5th semester",
+    "image": "https://images.unsplash.com/photo-1497633762265-9d176313f890",
+    "shift": "Day"
+  },
+  {
+    "id": 7,
+    "semester": "7th semester",
+    "image": "https://images.unsplash.com/photo-1503676260728-1c09da094754",
+    "shift": "Morning"
+  },
+  {
+    "id": 8,
+    "semester": "7th semester",
+    "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644",
+    "shift": "Day"
+  }
+]
